@@ -1,5 +1,6 @@
 using System.Buffers;
 using System.ComponentModel;
+using System.Globalization;
 using System.Text;
 
 namespace DragoAnt.Observer;
@@ -287,7 +288,7 @@ public ref struct DataPath
         {
             if (TryGetItemIndex(i, out var itemIndex))
             {
-                if (!TryAppend(destination, ref written, '[') || !itemIndex.TryFormat(destination[written..], out var digits))
+                if (!TryAppend(destination, ref written, '[') || !itemIndex.TryFormat(destination[written..], out var digits, provider: CultureInfo.InvariantCulture))
                 {
                     charsWritten = 0;
                     return false;

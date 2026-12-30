@@ -4,7 +4,7 @@ Issues and pull requests are welcome. For anything larger than a small fix, open
 
 ## Build and test
 
-The shared MSBuild settings come from [DragoAnt.MSBuildKit](https://github.com/DragoAnt/MSBuildKit), committed under `.toolkit/`, so a plain clone builds:
+The shared MSBuild settings come from [DragoAnt.Build.Sdk.Own](https://github.com/DragoAnt/Build.Sdk.Own), pinned in `global.json`, so a plain clone builds:
 
 ```sh
 git clone https://github.com/DragoAnt/Observer.git
@@ -37,15 +37,11 @@ Both libraries build with `EnforcePublicApiDocs`: a public member without an XML
 
 The public surface is pinned by `ApiSurfaceTests`. A change to it updates the matching `*.verified.txt` file in the same pull request, and anything but an addition needs a major version.
 
-## Build kit
+## Shared build settings
 
-`.toolkit/` is installed by DragoAnt.MSBuildKit; don't edit it by hand. Move to another kit release with its update script and commit the result:
+The shared MSBuild settings come from [DragoAnt.Build.Sdk.Own](https://github.com/DragoAnt/Build.Sdk.Own), an MSBuild SDK from nuget.org. `global.json` pins its version; change that line to move to another release.
 
-```sh
-sh .toolkit/update.sh --version 0.2.0      # or: pwsh .toolkit/update.ps1 -Version 0.2.0
-```
-
-Repository settings live in `Directory.Build.props` (target frameworks, copyright), `Directory.Version.props` (the next release's `VersionPrefix`, one version for every package of the repository) and `Directory.Packages.props` (package versions the kit does not provide).
+Repository settings live in `Directory.Build.props` (target frameworks, team), `Directory.Version.props` (the next release's `VersionPrefix`, one version for every package of the repository) and `Directory.Packages.props` (package versions the SDK does not provide).
 
 ## Pull requests
 

@@ -1,7 +1,8 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <TargetFrameworks>netstandard2.0</TargetFrameworks>
-    <MSKit_SkipAudit_TargetFrameworkOverride>True</MSKit_SkipAudit_TargetFrameworkOverride>
+    <!-- DASDKSHARED009: the only project for netstandard2.0. -->
+    <NoWarn>$(NoWarn);DASDKSHARED009</NoWarn>
     <RootNamespace>DragoAnt.Observer</RootNamespace>
     <Description>Format-neutral masking vocabulary of the DragoAnt observers: MaskKind and MaskTag, with no dependencies, so a model library can name how its values are masked without referencing an observer.</Description>
     <EnforcePublicApiDocs>true</EnforcePublicApiDocs>

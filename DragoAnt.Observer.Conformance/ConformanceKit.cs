@@ -169,8 +169,8 @@ public static class ConformanceKit
     {
         try
         {
-            await using var inputStream = new MemoryStream(input);
-            await using var outputStream = new MemoryStream();
+            using var inputStream = new MemoryStream(input);
+            using var outputStream = new MemoryStream();
             var reader = PipeReader.Create(inputStream, new StreamPipeReaderOptions(bufferSize: 1, minimumReadSize: 1));
             var writer = PipeWriter.Create(outputStream, new StreamPipeWriterOptions(leaveOpen: true));
             try
