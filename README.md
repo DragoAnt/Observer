@@ -31,6 +31,12 @@ You usually reference a format package instead, which brings Core: [DragoAnt.Sys
 dotnet add package DragoAnt.Observer.Core
 ```
 
+## Requirements
+
+| What | Needed |
+| --- | --- |
+| .NET | 8 or later. `DragoAnt.Observer.Abstractions` alone has `netstandard2.0`, so .NET Framework 4.6.2 or later too |
+
 ## Quick start
 
 ```csharp
