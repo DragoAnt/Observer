@@ -1,11 +1,11 @@
 # DragoAnt.Observer
 
-Format-neutral building blocks of the DragoAnt observers — mask tags, paths, name tests, results, options, value and comment policies, and the masking strategy — so that one strategy or policy works for JSON today and for CSV and YAML next.
-
 [![CI](https://img.shields.io/github/actions/workflow/status/DragoAnt/Observer/ci.yml?branch=main)](https://github.com/DragoAnt/Observer/actions/workflows/ci.yml)
 [![NuGet](https://img.shields.io/nuget/v/DragoAnt.Observer.Core)](https://www.nuget.org/packages/DragoAnt.Observer.Core)
 [![License](https://img.shields.io/github/license/DragoAnt/Observer)](https://github.com/DragoAnt/Observer/blob/main/LICENSE)
 ![.NET](https://img.shields.io/badge/.NET-8.0%20%7C%2010.0%20%7C%20netstandard2.0-512BD4)
+
+Format-neutral building blocks of the DragoAnt observers — mask tags, paths, name tests, results, options, value and comment policies, and the masking strategy — so that one strategy or policy works for JSON today and for CSV and YAML next.
 
 ## Packages
 
